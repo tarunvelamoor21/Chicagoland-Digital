@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, CalendarClock } from "lucide-react"
+import { MapPin, Phone, Mail } from "lucide-react"
 
 export function ContactInfo() {
   return (
@@ -37,28 +37,6 @@ export function ContactInfo() {
             Palatine, Schaumburg, Arlington Heights, Glenview, Niles, Northbrook,
             Morton Grove, and the surrounding northwest Chicago suburbs.
           </p>
-        </div>
-      </div>
-
-      {/* Calendar booking placeholder */}
-      <div className="rounded-2xl border border-dashed border-border bg-background p-6 sm:p-8">
-        <div className="flex items-center gap-3">
-          <div className="flex size-11 items-center justify-center rounded-xl bg-accent/15">
-            <CalendarClock className="size-5 text-foreground" />
-          </div>
-          <div>
-            <h3 className="font-heading text-lg font-bold text-foreground">
-              Prefer to book a call?
-            </h3>
-            <p className="text-sm text-muted-foreground">Grab a time that works for you.</p>
-          </div>
-        </div>
-        <div className="mt-5 flex min-h-44 items-center justify-center rounded-xl bg-secondary text-center text-sm text-muted-foreground">
-          <span className="px-6">
-            Calendar booking widget goes here
-            <br />
-            <span className="text-xs">(Calendly / Cal.com embed)</span>
-          </span>
         </div>
       </div>
     </div>

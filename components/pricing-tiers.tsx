@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils"
 const tiers = [
   {
     name: "Starter",
-    price: "$499",
+    price: "Starting at $800",
     cadence: "one-time",
     blurb: "A professional website to get your business online and looking credible.",
     features: [
@@ -15,12 +15,12 @@ const tiers = [
       "Basic on-page SEO",
       "1 year of hosting included",
     ],
-    cta: "Start with Starter",
+    cta: "Get a free audit",
     highlighted: false,
   },
   {
     name: "Growth",
-    price: "$799",
+    price: "Starting at $600",
     cadence: "per month",
     blurb: "Everything you need to climb the local rankings and keep the phone ringing.",
     features: [
@@ -31,23 +31,23 @@ const tiers = [
       "Monthly reporting & strategy call",
       "Priority support",
     ],
-    cta: "Choose Growth",
+    cta: "Get a free audit",
     highlighted: true,
   },
   {
     name: "Pro",
-    price: "$1,499",
-    cadence: "per month",
-    blurb: "Aggressive growth for multi-location and competitive service businesses.",
+    price: "Custom pricing",
+    cadence: "",
+    blurb: "A premium, high-touch version of Growth for established service businesses that want more hands-on attention.",
     features: [
       "Everything in Growth, plus:",
       "Multi-location SEO",
       "Landing pages for each service",
       "Competitor tracking & analysis",
       "Paid search management",
-      "Dedicated account manager",
+      "Direct access to your strategist",
     ],
-    cta: "Go Pro",
+    cta: "Get a free audit",
     highlighted: false,
   },
 ]

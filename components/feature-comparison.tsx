@@ -6,18 +6,20 @@ const tierNames = ["Starter", "Growth", "Pro"] as const
 const rows: { feature: string; values: (boolean | string)[] }[] = [
   { feature: "Custom website included", values: [true, true, true] },
   { feature: "Mobile-first responsive design", values: [true, true, true] },
+  { feature: "Contact form & click-to-call", values: [true, true, true] },
   { feature: "Google Business Profile setup", values: [true, true, true] },
   { feature: "On-page SEO", values: ["Basic", "Advanced", "Advanced"] },
-  { feature: "Hosting included", values: [true, true, true] },
+  { feature: "Hosting included", values: [true, false, false] },
   { feature: "Ongoing local SEO & content", values: [false, true, true] },
   { feature: "Google Business Profile management", values: [false, true, true] },
   { feature: "Review generation & responses", values: [false, true, true] },
   { feature: "Monthly reporting & strategy call", values: [false, true, true] },
+  { feature: "Priority support", values: [false, true, true] },
+  { feature: "Direct founder access", values: [false, true, true] },
   { feature: "Multi-location SEO", values: [false, false, true] },
   { feature: "Service landing pages", values: [false, false, true] },
   { feature: "Competitor tracking", values: [false, false, true] },
   { feature: "Paid search management", values: [false, false, true] },
-  { feature: "Dedicated account manager", values: [false, false, true] },
 ]
 
 function Cell({ value }: { value: boolean | string }) {
